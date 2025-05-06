@@ -1,4 +1,4 @@
-# Dalini App (تطبيق دليني)
+# Dalini App
 
 A mobile application built with Flutter that provides a comprehensive public transportation solution for Iraq. Dalini helps users navigate public transit systems across Iraqi cities, offering real-time information about routes, stops, and schedules.
 
